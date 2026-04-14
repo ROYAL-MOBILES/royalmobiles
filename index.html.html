@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Mobiles - Singrayakonda, Prakasam District</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            font-size: 3em;
+            font-weight: bold;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .tagline {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        .hero {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 20px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .hero h2 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.3em;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+
+        .service-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .contact-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-item:hover {
+            transform: scale(1.05);
+        }
+
+        .contact-item i {
+            font-size: 2em;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .phone-link {
+            color: white;
+            text-decoration: none;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+
+        .phone-link:hover {
+            text-decoration: underline;
+        }
+
+        .email-link {
+            color: #ffd700;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .email-link:hover {
+            text-decoration: underline;
+        }
+
+        .map-container {
+            margin-top: 30px;
+            height: 300px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: transform 0.3s ease;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            font-size: 1.1em;
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2.2em;
+            }
+            
+            .hero h2 {
+                font-size: 2em;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1 class="logo">👑 Royal Mobiles</h1>
+            <p class="tagline">Your Trusted Mobile Partner in Singrayakonda</p>
+            <p class="introduce">using advance technology and advance techniqes in mobile repairing</p>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>Premium Mobile Services & Accessories</h2>
+            <p>software issues | Repairs | Accessories | Best Prices</p>
+            <a href="tel:+918688088878" class="btn">📞 Call Now</a>
+            <a href="mailto:royalmobiles1238@gmail.com" class="btn">✉️ Send Email</a>
+        </section>
+
+        <!-- Services Section -->
+<section class="services" id="services">
+    <div class="container" style="max-width: 1200px; margin: 0 auto 40px; padding: 0 20px;">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="font-size: 2.8em; color: #2c3e50; margin-bottom: 15px;">🚀 Our Premium Services</h2>
+            <p style="font-size: 1.3em; color: #666;">Everything you need for your mobile under one roof</p>
+        </div>
+        
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon">📱🔧</div>
+                <h3>software</h3>
+                <ul>
+                    <li>✅ unlockig the phone's password</li>
+                    <li>✅ software issues</li>
+                    <li>✅ phane hang issues</li>
+                    <li>✅ and any IC board issues AND mother board issues can solved</li>
+                </ul>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3>Mobile Repairs</h3>
+                <ul>
+                    <li>✅ Screen Replacement</li>
+                    <li>✅ Battery Change</li>
+                    <li>✅ Water Damage</li>
+                    <li>✅ Same Day Service</li>
+                </ul>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon">🎧</div>
+                <h3>Accessories</h3>
+                <ul>
+                    <li>✅ Premium Cases</li>
+                    <li>✅ Chargers & Cables</li>
+                    <li>✅ Earphones</li>
+                    <li>✅ Screen Guards</li>
+                </ul>
+            </div>
+
+            <!-- Service 4 - ADD YOURS HERE -->
+            <div class="service-card">
+                <div class="service-icon">💎</div>
+                <h3>Customization</h3>
+                <ul>
+                    <li>✅ Back Cover Printing</li>
+                    <li>✅ Tempered Glass</li>
+                    <li>✅ uv glass</li>
+                    <li>✅ camera lens</li>
+                </ul>
+            </div>
+
+            <!-- Service 5 - ADD YOURS HERE -->
+            <div class="service-card">
+                <div class="service-icon">📞</div>
+                <h3>Prepaid Recharge</h3>
+                <ul>
+                    <li>✅ All Networks</li>
+                    <li>✅ Instant Activation</li>
+                    <li>✅ any sim Recharge</li> 
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section class="booking-section" id="booking" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 60px 20px; margin: 60px 0;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 50px; color: white;">
+            <h2 style="font-size: 3em; margin-bottom: 20px;">📅 Book Your Service Now</h2>
+            <p style="font-size: 1.4em;">Get instant confirmation | Same day service | Best prices guaranteed</p>
+        </div>
+
+        <div class="booking-container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start;">
+            
+            <!-- Booking Form -->
+            <div class="booking-form-card">
+                <h3 style="color: #2c3e50; margin-bottom: 25px; font-size: 1.8em;">🔧 Quick Booking Form</h3>
+                
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label>👤 Name *</label>
+                        <input type="text" id="customerName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>📱 Phone Number *</label>
+                        <input type="tel" id="customerPhone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>🔧 Service Required *</label>
+                        <select id="serviceType" required>
+                            <option value="">Select Service</option>
+                            <option value="screen-repair">Screen Replacement</option>
+                            <option value="battery">Battery Replacement</option>
+                            <option value="software">Software Update</option>
+                            <option value="charging">Charging Issue</option>
+                            <option value="water-damage">Water Damage</option>
+                            <option value="other">Other Repair</option>
+                            <option value="Recharge">Recharge</option>
+                        </select>
+                    </div>
+
+                    </div class="form-group">
+                         <label>📞 Recharge</label>
+                         <input type="text" id="sim brand" placeholder="Ex: JIO,VI">
+
+                    <div class="form-group">
+                        <label>📱 Phone Model</label>
+                        <input type="text" id="phoneModel" placeholder="Ex: Samsung A50, iPhone 11">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>⏰ Preferred Time</label>
+                        <select id="preferredTime">
+                            <option value="morning">9 AM - 12 PM</option>
+                            <option value="afternoon">1 PM - 4 PM</option>
+                            <option value="evening">5 PM - 8 PM</option>
+                            <option value="anytime">Anytime (Walk-in)</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        🚀 Book Appointment
+                    </button>
+                </form>
+            </div>
+
+            <!-- Booking Info -->
+            <div class="booking-info">
+                <div style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 20px; backdrop-filter: blur(10px);">
+                    <h3 style="color: white; margin-bottom: 20px;">✅ Why Book With Us?</h3>
+                    <ul style="color: white; line-height: 2;">
+                        <li>🎯 <strong>30 Min Service</strong> for most repairs</li>
+                        <li>💰 <strong>Best Prices</strong> guaranteed</li>
+                        <li>🔒 <strong>1 Year Warranty</strong> on repairs</li>
+                        <li>📞 <strong>Free Pickup/Delivery</strong> (5km radius)</li>
+                        <li>⭐ <strong>1000+ Happy Customers</strong></li>
+                    </ul>
+                </div>
+
+                <!-- WhatsApp Quick Buttons -->
+                <div style="margin-top: 30px;">
+                    <div class="whatsapp-buttons">
+                        <a href="https://wa.me/+918688088878?text=Hi%20Royal%20Mobiles%2C%20I%20want%20to%20book%20service" 
+                           class="whatsapp-btn" target="_blank">
+                            💬 WhatsApp Booking
+                        </a>
+                        <a href="tel:+918688088878" class="call-btn">
+                            📞 Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- Accessories Shop Section -->
+<section class="accessories-section" id="shop" style="padding: 60px 20px; background: #f8f9fa;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2 style="font-size: 3em; color: #2c3e50; margin-bottom: 15px;">🛍️ Premium Accessories</h2>
+            <p style="font-size: 1.4em; color: #666;">Best quality at unbeatable prices | Original products guaranteed</p>
+        </div>
+
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(45deg, #ff9a9e, #fecfef);">
+                    📱
+                </div>
+                <h3>Premium Back Cover</h3>
+                <div class="price">
+                    <span class="old-price">₹299</span>
+                    <span class="new-price">₹199</span>
+                </div>
+                <p>Shockproof | All Colors Available | Lifetime Warranty</p>
+                <div class="product-actions">
+                    <a href="https://wa.me/918688088878?text=Hi%20I%20want%20to%20buy%20Premium%20Back%20Cover%20(Rs%20199)" class="buy-btn">
+                        🛒 Buy Now ₹199
+                    </a>
+                    <a href="#booking" class="service-btn" style="background: #4ecdc4;">🔧 Install</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(45deg, #a8edea, #fed6e3);">
+                    🛡️
+                </div>
+                <h3>3D Tempered Glass</h3>
+                <div class="price">
+                    <span class="old-price">₹199</span>
+                    <span class="new-price">₹99</span>
+                </div>
+                <p>Full Coverage | Anti-Scratch | Bubble Free</p>
+                <div class="product-actions">
+                    <a href="https://wa.me/918688088878?text=Hi%20I%20want%20to%20buy%203D%20Tempered%20Glass%20(Rs%2099)" class="buy-btn">
+                        🛒 Buy Now ₹99
+                    </a>
+                    <a href="#booking" class="service-btn" style="background: #4ecdc4;">🔧 Install</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(45deg, #ffecd2, #fcb69f);">
+                    🔌
+                </div>
+                <h3>Fast Charger 20W</h3>
+                <div class="price">
+                    <span class="old-price">₹599</span>
+                    <span class="new-price">₹399</span>
+                </div>
+                <p>Original | Type-C/Lightning | 1 Year Warranty</p>
+                <div class="product-actions">
+                    <a href="https://wa.me/918688088878?text=Hi%20I%20want%20to%20buy%20Fast%20Charger%2020W%20(Rs%20399)" class="buy-btn">
+                        🛒 Buy Now ₹399
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(45deg, #d299c2, #fef9d7);">
+                    🎧
+                </div>
+                <h3>Wireless Earbuds</h3>
+                <div class="price">
+                    <span class="old-price">₹1499</span>
+                    <span class="new-price">₹999</span>
+                </div>
+                <p>Bluetooth 5.0 | 20H Playtime | Noise Cancellation</p>
+                <div class="product-actions">
+                    <a href="https://wa.me/918688088878?text=Hi%20I%20want%20to%20buy%20Wireless%20Earbuds%20(Rs%20999)" class="buy-btn">
+                        🛒 Buy Now ₹999
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(45deg, #a1c4fd, #c2e9fb);">
+                    🔋
+                </div>
+                <h3>Power Bank 10000mAh</h3>
+                <div class="price">
+                    <span class="old-price">₹899</span>
+                    <span class="new-price">₹699</span>
+                </div>
+                <p>Fast Charging | LED Display | Multi-Device</p>
+                <div class="product-actions">
+                    <a href="https://wa.me/918688088878?text=Hi%20I%20want%20to%20buy%20Power%20Bank%2010000mAh%20(Rs%20699)" class="buy-btn">
+                        🛒 Buy Now ₹699
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(45deg, #ffafbd, #ffc3a0);">
+                    💎
+                </div>
+                <h3>Custom Print Case</h3>
+                <div class="price">
+                    <span class="old-price">₹399</span>
+                    <span class="new-price">₹299</span>
+                </div>
+                <p>Your Photo | Any Design | Premium Finish</p>
+                <div class="product-actions">
+                    <a href="https://wa.me/918688088878?text=Hi%20I%20want%20Custom%20Print%20Case%20(Rs%20299)%20-%20Send%20design" class="buy-btn">
+                        🛒 Customize ₹299
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- View All Button -->
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="https://wa.me/918688088878?text=Hi%20Royal%20Mobiles%2C%20Show%20me%20all%20accessories%20catalogue" 
+               class="btn" style="font-size: 1.3em; padding: 20px 50px;">
+                👀 View Complete Catalogue
+            </a>
+        </div>
+    </div>
+</section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <h2>🛒 Visit Us Today!</h2>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i>📞</i>
+                    <strong>Phone:</strong><br>
+                    <a href="tel:+918688088878" class="phone-link">86880 88878</a>
+                </div>
+                <div class="contact-item">
+                    <i>📧</i>
+                    <strong>Email:</strong><br>
+                    <a href="mailto:royalmobiles1238@gmail.com" class="email-link">royalmobiles1238@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <i>📍</i>
+                    <strong>Address:</strong><br>
+                    <span style="font-size: 1.1em;">Singrayakonda<br>
+                    Prakasam District<br>
+                    Andhra Pradesh</span>
+                </div>
+            </div>
+
+            <p style="font-size: 1.2em; color: #2c3e50; margin-top: 20px;">
+                Open: 9:00 AM - 9:00 PM (mon-sat)
+                sun: 9:00 AM - 6:30 pm
+
+        </section>
+
+    <!-- Google Maps Section -->
+<section class="map-section" style="margin: 40px 0; background: rgba(255,255,255,0.95); padding: 30px; border-radius: 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.2);">
+    <h3 style="text-align: center; margin-bottom: 25px; color: #2c3e50; font-size: 1.8em;">📍 Find Us Here</h3>
+    <div style="position: relative; overflow: hidden; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+        <iframe 
+            
+            src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d212.38635678832105!2d80.02337462764734!3d15.253186110914742!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1776069577240!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+  
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Royal Mobiles. All Rights Reserved. | Singrayakonda, Prakasam District, AP</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add click animation to contact items
+        document.querySelectorAll('.contact-item').forEach(item => {
+            item.addEventListener('click', function() {
+                this.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 150);
+            });
+        });
+    </script>
+</body>
+</html>
